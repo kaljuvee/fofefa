@@ -1,0 +1,52 @@
+{
+  "scenes": [
+    {
+      "path": "/home/ubuntu/fofefa/assets/videos/amazon_origin.mp4",
+      "prompt": "Serene Amazon River at golden hour, mystical atmosphere with soft glowing light reflecting on calm water, lush tropical vegetation, magical and dreamy ambiance where sleep spirits are born, cinematic lighting, peaceful and enchanting",
+      "title": "Amazon Origin"
+    },
+    {
+      "path": "/home/ubuntu/fofefa/assets/videos/cozy_bedroom.mp4",
+      "prompt": "Cozy bedroom scene with soft warm lighting, comfortable bed with various cute plushies including white bears and sheep like in the reference image, peaceful sleeping atmosphere, gentle shadows, dreamy and comforting mood, bedtime story setting",
+      "title": "Cozy Bedroom"
+    },
+    {
+      "path": "/home/ubuntu/fofefa/assets/videos/gentle_touches.mp4",
+      "prompt": "Close-up of gentle hands making soft touching gestures, warm lighting, tender movements showing care and affection, peaceful and caring atmosphere, soft focus background, bedtime comfort",
+      "title": "Gentle Touches"
+    },
+    {
+      "path": "/home/ubuntu/fofefa/assets/videos/bububunny_cables.mp4",
+      "prompt": "Cute small white bunny similar to the plushies in reference image, investigating colorful cables on the floor, curious expression, cozy home interior, soft natural lighting, playful and innocent mood, whimsical story atmosphere",
+      "title": "Bububunny Adventures"
+    },
+    {
+      "path": "/home/ubuntu/fofefa/assets/videos/meeting_sleepy.mp4",
+      "prompt": "Corporate meeting room with people looking drowsy and sleepy, soft overhead lighting, cookies and tea on table, peaceful drowsy atmosphere, professional but relaxed setting, yawning and tired expressions",
+      "title": "Meeting Room Sleepiness"
+    }
+  ],
+  "narrations": [
+    {
+      "scene": "amazon_origin",
+      "text": "In the mystical waters of the Amazon River, on a beautiful evening, the first Dudub@ came into being. These magical sleep helpers have one simple mission: to help people get the good rest they deserve."
+    },
+    {
+      "scene": "cozy_bedroom",
+      "text": "The idea of plushies was born at the same time as the first Dudub@. While Dudub@s bring good sleep, plushies help maintain this peaceful slumber. There is a worldwide network of these gentle sleep guardians."
+    },
+    {
+      "scene": "gentle_touches",
+      "text": "A p@ can be done to every being - just put your thumb in your fist and wave gently. A b@ has even more gentleness, like a soft feather touch. The best b@s happen at bedtime, when you're warm and ready for sleep."
+    },
+    {
+      "scene": "bububunny_cables",
+      "text": "Bububunny was a curious little bunny who loved investigating cables around the house. After falling ill and recovering, she gained an extraordinary gift - the ability to remember everything perfectly."
+    },
+    {
+      "scene": "meeting_sleepy",
+      "text": "You can tell when Dudub@ has visited someone by their messy hair, like spaghetti that has fallen off the counter. In meeting rooms, Dudub@ moves invisibly, bringing peaceful drowsiness to tired listeners."
+    }
+  ],
+  "character_reference": "/home/ubuntu/fofefa/assets/images/characters.png"
+}
